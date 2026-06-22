@@ -21,13 +21,13 @@
     "backfill:prod": "tsx --env-file=.env.production src/backfill.ts"
   },
   "dependencies": {
-    "@ai-sdk/gateway": "^3.0.125",
-    "@libsql/client": "^0.15.0",
-    "@slack/web-api": "^7.9.0",
+    "@ai-sdk/gateway": "^3.0.133",
+    "@libsql/client": "^0.17.3",
+    "@slack/web-api": "^7.17.0",
     "@vercel/functions": "^2.0.0",
-    "ai": "^6.0.197",
+    "ai": "^6.0.208",
     "drizzle-orm": "^0.45.2",
-    "vercel": "^54.9.1",
+    "vercel": "^54.14.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
@@ -36,7 +36,7 @@
     "drizzle-kit": "^0.31.10",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0",
-    "vitest": "^4.1.8"
+    "vitest": "^4.1.9"
   },
   "packageManager": "pnpm@10.30.1"
 }
